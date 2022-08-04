@@ -1,4 +1,3 @@
-Welcome to the Biodegradable-Cosmetic-Packaging wiki!
 <html>
 <body>
 <p>Zingopackaging.com sells <a href="https://www.zingopackaging.com/" target="_blank" rel="noreferrer noopener">Biodegradable Cosmetic Packaging</a> that is among the sturdiest on the market and looks incredibly fashionable.</p>
